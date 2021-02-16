@@ -1,0 +1,40 @@
+# xDnsServerSecondaryZone
+
+## Parameters
+
+| Parameter | Attribute | DataType | Description | Allowed Values |
+| --- | --- | --- | --- | --- |
+| **Name** | Key | String | Name of the secondary zone | |
+| **MasterServers** | Required | StringArray[] | IP address or DNS name of the secondary DNS servers | |
+| **Ensure** | Write | String | Whether the secondary zone should be present or absent. | `Present`, `Absent` |
+| **Type** | Read | String | Type of the DNS server zone | |
+
+## Description
+
+The xDnsServerSecondaryZone DSC resource manages a standalone file-backed
+secondary zone on a Domain Name System (DNS) server. Secondary zones allow
+client machine in primary DNS zones to do DNS resolution of machines in the
+secondary DNS zone.
+
+## Examples
+
+### Example 1
+
+
+```powershell
+Configuration xDnsServerSecondaryZone_config
+{
+    Import-DscResource -ModuleName 'xDnsServer'
+
+    Node localhost
+    {
+        xDnsServerSecondaryZone 'sec'
+        {
+            Ensure        = 'Present'
+            Name          = 'demo.contoso.com'
+            MasterServers = '192.168.10.2'
+        }
+    }
+}
+```
+
