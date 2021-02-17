@@ -2,6 +2,7 @@
  
 - [Home](Home)
 - [xDnsRecord](xDnsRecord)
+- [xDnsRecordMx](xDnsRecordMx)
 - [xDnsRecordSrv](xDnsRecordSrv)
 - [xDnsServerADZone](xDnsServerADZone)
 - [xDnsServerClientSubnet](xDnsServerClientSubnet)
