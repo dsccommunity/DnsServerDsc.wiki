@@ -16,6 +16,7 @@ The xDnsServerZoneTransfer DSC resource manages the replication settings of DNS 
 
 ### Example 1
 
+This configuration will manage a DNS zone transfer
 
 ```powershell
 Configuration xDnsServerZoneTransfer_config

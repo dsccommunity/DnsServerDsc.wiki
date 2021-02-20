@@ -15,6 +15,7 @@ The xDnsServerRootHint DSC resource manages root hints on a Domain Name System (
 
 ### Example 1
 
+This configuration will manage the DNS server root hints
 
 ```powershell
 Configuration xDnsServerRootHint_set_config
@@ -48,6 +49,7 @@ Configuration xDnsServerRootHint_set_config
 
 ### Example 2
 
+This configuration will remove the DNS server root hints
 
 ```powershell
 Configuration xDnsServerRootHint_remove_config

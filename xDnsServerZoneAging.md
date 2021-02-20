@@ -19,6 +19,7 @@ A resource record can remain on a DNS server after the resource is no longer par
 
 ### Example 1
 
+This configuration will manage aging of a DNS forward zone
 
 ```powershell
 Configuration xDnsServerZoneAging_forward_config
@@ -40,6 +41,7 @@ Configuration xDnsServerZoneAging_forward_config
 
 ### Example 2
 
+This configuration will manage aging of a DNS reverse zone
 
 ```powershell
 Configuration xDnsServerZoneAging_reverse_config

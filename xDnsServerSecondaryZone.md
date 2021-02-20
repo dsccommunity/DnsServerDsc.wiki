@@ -20,6 +20,7 @@ secondary DNS zone.
 
 ### Example 1
 
+This configuration will manage a secondary standalone DNS zone
 
 ```powershell
 Configuration xDnsServerSecondaryZone_config

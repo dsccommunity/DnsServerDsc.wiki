@@ -19,6 +19,7 @@ The xDnsRecord DSC resource manages IPv4 host (A), CName, or PTR DNS records aga
 
 ### Example 1
 
+This configuration will manage a DNS A record
 
 ```powershell
 Configuration xDnsRecord_ARecord_config
@@ -41,6 +42,7 @@ Configuration xDnsRecord_ARecord_config
 
 ### Example 2
 
+This configuration will manage a pair of round-robin DNS A records
 
 ```powershell
 Configuration xDnsRecord_RoundRobin_config
@@ -72,6 +74,7 @@ Configuration xDnsRecord_RoundRobin_config
 
 ### Example 3
 
+This configuration will manage a DNS CName record
 
 ```powershell
 Configuration xDnsRecord_CName_config
@@ -94,6 +97,7 @@ Configuration xDnsRecord_CName_config
 
 ### Example 4
 
+This configuration will manage a DNS PTR record
 
 ```powershell
 Configuration xDnsRecord_PTR_config
@@ -116,6 +120,7 @@ Configuration xDnsRecord_PTR_config
 
 ### Example 5
 
+This configuration will remove a DNS A record
 
 ```powershell
 Configuration xDnsRecord_ARecordRemove_config

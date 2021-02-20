@@ -21,6 +21,7 @@ The xDnsServerClientSubnet DSC resource manages DNS Client Subnets on a Domain N
 
 ### Example 1
 
+This configuration will manage a DNS client subnet
 
 ```powershell
 Configuration xDnsServerClientSubnet_config

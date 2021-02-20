@@ -21,6 +21,7 @@ You can manage the master servers, forwarder time-out, recursion, recursion scop
 
 ### Example 1
 
+This configuration will manage a DNS server conditional forwarder
 
 ```powershell
 Configuration xDnsServerConditionalForwarder_config

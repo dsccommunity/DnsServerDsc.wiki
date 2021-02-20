@@ -1,6 +1,6 @@
 # Welcome to the xDnsServer wiki
 
-<sup>*xDnsServer v2.0.0-preview0007*</sup>
+<sup>*xDnsServer v2.0.0-preview0008*</sup>
 
 Here you will find all the information you need to make use of the xDnsServer
 DSC resources in the latest release. This includes details of the resources
@@ -47,6 +47,33 @@ The minimum Windows Management Framework (PowerShell) version required is 5.0
 or higher, which ships with Windows 10 or Windows Server 2016,
 but can also be installed on Windows 7 SP1, Windows 8.1, Windows Server 2012,
 and Windows Server 2012 R2.
+
+To use the DSC resources in the module xDnsServer the _Microsoft DNS Server_
+need to be installed on the node the resource is configured to target. The
+_Microsoft DNS Server_ role can be installed in various ways, but one way
+is through DSC.
+
+```powershell
+WindowsFeature InstallDNS
+{
+    Ensure = 'Present'
+    Name   = 'DNS'
+}
+```
+
+The DSC resources requires the [DnsServer](https://docs.microsoft.com/en-us/powershell/module/dnsserver)
+PowerShell module that is either installed by installing the _Microsoft DNS Server_
+role like above, or by just adding the DNS Server Tools part of Remote Server
+Administration Tools (RSAT) feature if the target node configures a remote
+_Microsoft DNS Server_.
+
+```powershell
+WindowsFeature InstallDNSTools
+{
+    Ensure = 'Present'
+    Name   = 'RSAT-DNS-Server'
+}
+```
 
 ## Change log
 

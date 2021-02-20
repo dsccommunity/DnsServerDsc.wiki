@@ -22,6 +22,7 @@ The name of the scope should adhere to the same conventions as the zone name. Th
 
 ### Example 1
 
+This configuration will manage a DNS zone scope
 
 ```powershell
 Configuration xDnsServerZoneScope_config

@@ -51,6 +51,7 @@ Configuration xDnsServerADZone_forward_config
 
 ### Example 2
 
+This configuration will manage an AD integrated DNS reverse lookup zone
 
 ```powershell
 Configuration xDnsServerADZone_reverse_config

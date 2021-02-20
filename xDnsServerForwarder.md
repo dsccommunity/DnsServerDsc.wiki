@@ -16,6 +16,7 @@ The xDnsServerForwarder DSC resource manages the DNS forwarder list of a Domain 
 
 ### Example 1
 
+This configuration will set the DNS forwarders
 
 ```powershell
 Configuration xDnsServerForwarder_set_config
@@ -37,6 +38,7 @@ Configuration xDnsServerForwarder_set_config
 
 ### Example 2
 
+This configuration will remove all the DNS forwarders
 
 ```powershell
 Configuration xDnsServerForwarder_remove_config
