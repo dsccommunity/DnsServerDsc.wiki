@@ -57,3 +57,23 @@ Configuration xDnsServerForwarder_remove_config
 }
 ```
 
+### Example 3
+
+This configuration will remove all the DNS forwarders
+
+```powershell
+Configuration xDnsServerForwarder_SetUseRootHint_Config
+{
+    Import-DscResource -ModuleName 'xDnsServer'
+
+    Node localhost
+    {
+        xDnsServerForwarder 'SetUseRootHints'
+        {
+            IsSingleInstance = 'Yes'
+            UseRootHint      = $true
+        }
+    }
+}
+```
+
