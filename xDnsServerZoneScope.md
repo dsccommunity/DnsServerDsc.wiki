@@ -7,6 +7,7 @@
 | **Name** | Key | String | Specifies the name of the Zone Scope. | |
 | **ZoneName** | Key | String | Specify the existing DNS Zone to add a scope to. | |
 | **Ensure** | Write | String | Should this DNS Server Zone Scope be present or absent | `Present`, `Absent` |
+| **ZoneFile** | Read | String | Returns the zone scope filename. | |
 
 ## Description
 
