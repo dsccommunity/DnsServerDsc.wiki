@@ -1,6 +1,8 @@
 # xDnsServer Module
  
 - [DnsRecordA](DnsRecordA)
+- [DnsRecordAaaa](DnsRecordAaaa)
+- [DnsRecordAaaaScoped](DnsRecordAaaaScoped)
 - [DnsRecordAScoped](DnsRecordAScoped)
 - [DnsRecordCname](DnsRecordCname)
 - [DnsRecordCnameScoped](DnsRecordCnameScoped)
