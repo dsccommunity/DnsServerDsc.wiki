@@ -22,16 +22,12 @@
 | **EnableDirectoryPartitions** | Write | Boolean | Specifies whether support for application directory partitions is enabled on the DNS Server. | |
 | **EnableDnsSec** | Write | UInt32 | Specifies whether the DNS Server includes DNSSEC-specific RRs, KEY, SIG, and NXT in a response. | |
 | **EnableEDnsProbes** | Write | Boolean | Specifies the behavior of the DNS Server. When TRUE, the DNS Server always responds with OPT resource records according to RFC 2671, unless the remote server has indicated it does not support EDNS in a prior exchange. If FALSE, the DNS Server responds to queries with OPTs only if OPTs are sent in the original query. | |
-| **EventLogLevel** | Write | UInt32 | Indicates which events the DNS Server records in the Event Viewer system log. | |
 | **ForwardDelegations** | Write | UInt32 | Specifies whether queries to delegated sub-zones are forwarded. | |
 | **Forwarders** | Write | StringArray[] | Enumerates the list of IP addresses of Forwarders to which the DNS Server forwards queries. | |
 | **ForwardingTimeout** | Write | UInt32 | Time, in seconds, a DNS Server forwarding a query will wait for resolution from the forwarder before attempting to resolve the query itself. | |
 | **IsSlave** | Write | Boolean | TRUE if the DNS server does not use recursion when name-resolution through forwarders fails. | |
 | **ListenAddresses** | Write | StringArray[] | Enumerates the list of IP addresses on which the DNS Server can receive queries. | |
 | **LocalNetPriority** | Write | Boolean | Indicates whether the DNS Server gives priority to the local net address when returning A records. | |
-| **LogFileMaxSize** | Write | UInt32 | Size of the DNS Server debug log, in bytes. | |
-| **LogFilePath** | Write | String | File name and path for the DNS Server debug log. | |
-| **LogIPFilterList** | Write | StringArray[] | List of IP addresses used to filter DNS events written to the debug log. | |
 | **LogLevel** | Write | UInt32 | Indicates which policies are activated in the Event Viewer system log. | |
 | **LooseWildcarding** | Write | Boolean | Indicates whether the DNS Server performs loose wildcarding. | |
 | **MaxCacheTTL** | Write | UInt32 | Maximum time, in seconds, the record of a recursive name query may remain in the DNS Server cache. | |

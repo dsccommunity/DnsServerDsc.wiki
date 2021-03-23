@@ -1,5 +1,13 @@
 # xDnsServer Module
  
+- [DnsRecordA](DnsRecordA)
+- [DnsRecordAScoped](DnsRecordAScoped)
+- [DnsRecordCname](DnsRecordCname)
+- [DnsRecordCnameScoped](DnsRecordCnameScoped)
+- [DnsRecordPtr](DnsRecordPtr)
+- [DnsRecordSrv](DnsRecordSrv)
+- [DnsRecordSrvScoped](DnsRecordSrvScoped)
+- [DnsServerScavenging](DnsServerScavenging)
 - [Home](Home)
 - [xDnsRecord](xDnsRecord)
 - [xDnsRecordMx](xDnsRecordMx)
