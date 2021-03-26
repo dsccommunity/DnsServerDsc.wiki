@@ -1,6 +1,6 @@
 # Welcome to the xDnsServer wiki
 
-<sup>*xDnsServer v2.0.0-preview0016*</sup>
+<sup>*xDnsServer v2.0.0-preview0017*</sup>
 
 Here you will find all the information you need to make use of the xDnsServer
 DSC resources in the latest release. This includes details of the resources

@@ -6,6 +6,8 @@
 - [DnsRecordAScoped](DnsRecordAScoped)
 - [DnsRecordCname](DnsRecordCname)
 - [DnsRecordCnameScoped](DnsRecordCnameScoped)
+- [DnsRecordMx](DnsRecordMx)
+- [DnsRecordMxScoped](DnsRecordMxScoped)
 - [DnsRecordPtr](DnsRecordPtr)
 - [DnsRecordSrv](DnsRecordSrv)
 - [DnsRecordSrvScoped](DnsRecordSrvScoped)

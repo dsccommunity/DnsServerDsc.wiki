@@ -1,0 +1,89 @@
+# DnsRecordMxScoped
+
+## Parameters
+
+| Parameter | Attribute | DataType | Description | Allowed Values |
+| --- | --- | --- | --- | --- |
+| **ZoneScope** | Key | System.String | Specifies the name of a zone scope. (Key Parameter) | |
+
+## Description
+
+The DnsRecordMxScoped DSC resource manages MX DNS records against a specific zone and zone scope on a Domain Name System (DNS) server.
+
+## Examples
+
+### Example 1
+
+This configuration will ensure a DNS MX record exists when only the mandatory properties are specified.
+
+```powershell
+Configuration DnsRecordMxScoped_Mandatory_config
+{
+    Import-DscResource -ModuleName 'xDnsServer'
+
+    Node localhost
+    {
+        DnsRecordMxScoped 'TestRecord'
+        {
+            ZoneName     = 'contoso.com'
+            ZoneScope    = 'external'
+            EmailDomain  = 'contoso.com'
+            MailExchange = 'mailserver1.contoso.com'
+            Priority     = 20
+            Ensure       = 'Present'
+        }
+    }
+}
+```
+
+### Example 2
+
+This configuration will ensure a DNS MX record exists when all properties are specified.
+
+```powershell
+Configuration DnsRecordMxScoped_Full_config
+{
+    Import-DscResource -ModuleName 'xDnsServer'
+
+    Node localhost
+    {
+        DnsRecordMxScoped 'TestRecord'
+        {
+            ZoneName     = 'contoso.com'
+            ZoneScope    = 'external'
+            EmailDomain  = 'contoso.com'
+            MailExchange = 'mailserver1.contoso.com'
+            Priority     = 20
+            TimeToLive   = '01:00:00'
+            DnsServer    = 'localhost'
+            Ensure       = 'Present'
+        }
+    }
+}
+```
+
+### Example 3
+
+This configuration will ensure a DNS MX record does not exist when mandatory properties are specified.
+
+Note that the 'Priority' property value will be ignored when determining whether the record is to be removed.
+
+```powershell
+Configuration DnsRecordMxScoped_Remove_config
+{
+    Import-DscResource -ModuleName 'xDnsServer'
+
+    Node localhost
+    {
+        DnsRecordMxScoped 'TestRecord'
+        {
+            ZoneName     = 'contoso.com'
+            ZoneScope    = 'external'
+            EmailDomain  = 'contoso.com'
+            MailExchange = 'mailserver1.contoso.com'
+            Priority     = 20
+            Ensure       = 'Absent'
+        }
+    }
+}
+```
