@@ -11,9 +11,6 @@
 | **AutoConfigFileZones** | Write | UInt32 | Indicates which standard primary zones that are authoritative for the name of the DNS Server must be updated when the name server changes. | |
 | **BindSecondaries** | Write | Boolean | Determines the AXFR message format when sending to non-Microsoft DNS Server secondaries. | |
 | **BootMethod** | Write | UInt32 | Initialization method for the DNS Server. | |
-| **DefaultAgingState** | Write | Boolean | Default ScavengingInterval value set for all Active Directory-integrated zones created on this DNS Server. | |
-| **DefaultNoRefreshInterval** | Write | UInt32 | No-refresh interval, in hours, set for all Active Directory-integrated zones created on this DNS Server. | |
-| **DefaultRefreshInterval** | Write | UInt32 | Refresh interval, in hours, set for all Active Directory-integrated zones created on this DNS Server. | |
 | **DisableAutoReverseZones** | Write | Boolean | Indicates whether the DNS Server automatically creates standard reverse look up zones. | |
 | **DisjointNets** | Write | Boolean | Indicates whether the default port binding for a socket used to send queries to remote DNS Servers can be overridden. | |
 | **DsPollingInterval** | Write | UInt32 | Interval, in seconds, to poll the DS-integrated zones. | |
@@ -23,8 +20,6 @@
 | **EnableDnsSec** | Write | UInt32 | Specifies whether the DNS Server includes DNSSEC-specific RRs, KEY, SIG, and NXT in a response. | |
 | **EnableEDnsProbes** | Write | Boolean | Specifies the behavior of the DNS Server. When TRUE, the DNS Server always responds with OPT resource records according to RFC 2671, unless the remote server has indicated it does not support EDNS in a prior exchange. If FALSE, the DNS Server responds to queries with OPTs only if OPTs are sent in the original query. | |
 | **ForwardDelegations** | Write | UInt32 | Specifies whether queries to delegated sub-zones are forwarded. | |
-| **Forwarders** | Write | StringArray[] | Enumerates the list of IP addresses of Forwarders to which the DNS Server forwards queries. | |
-| **ForwardingTimeout** | Write | UInt32 | Time, in seconds, a DNS Server forwarding a query will wait for resolution from the forwarder before attempting to resolve the query itself. | |
 | **IsSlave** | Write | Boolean | TRUE if the DNS server does not use recursion when name-resolution through forwarders fails. | |
 | **ListenAddresses** | Write | StringArray[] | Enumerates the list of IP addresses on which the DNS Server can receive queries. | |
 | **LocalNetPriority** | Write | Boolean | Indicates whether the DNS Server gives priority to the local net address when returning A records. | |
@@ -38,7 +33,6 @@
 | **RecursionTimeout** | Write | UInt32 | Elapsed seconds before the DNS Server gives up recursive query. | |
 | **RoundRobin** | Write | Boolean | Indicates whether the DNS Server round robins multiple A records. | |
 | **RpcProtocol** | Write | SInt16 | RPC protocol or protocols over which administrative RPC runs. | |
-| **ScavengingInterval** | Write | UInt32 | Interval, in hours, between two consecutive scavenging operations performed by the DNS Server. | |
 | **SecureResponses** | Write | Boolean | Indicates whether the DNS Server exclusively saves records of names in the same subtree as the server that provided them. | |
 | **SendPort** | Write | UInt32 | Port on which the DNS Server sends UDP queries to other servers. | |
 | **StrictFileParsing** | Write | Boolean | Indicates whether the DNS Server parses zone files strictly. | |
@@ -79,14 +73,12 @@ Configuration xDnsServerSetting_CurrentNode_Config
             DnsServer           = 'localhost'
             ListenAddresses    = '10.0.0.4'
             IsSlave            = $true
-            Forwarders         = @('168.63.129.16', '168.63.129.18')
             RoundRobin         = $true
             LocalNetPriority   = $true
             SecureResponses    = $true
             NoRecursion        = $false
             BindSecondaries    = $false
             StrictFileParsing  = $false
-            ScavengingInterval = 168
             LogLevel           = 50393905
         }
     }
@@ -110,14 +102,12 @@ Configuration xDnsServerSetting_RemoteNode_Config
             DnsServer           = 'dns1.company.local'
             ListenAddresses    = '10.0.0.4'
             IsSlave            = $true
-            Forwarders         = @('168.63.129.16', '168.63.129.18')
             RoundRobin         = $true
             LocalNetPriority   = $true
             SecureResponses    = $true
             NoRecursion        = $false
             BindSecondaries    = $false
             StrictFileParsing  = $false
-            ScavengingInterval = 168
             LogLevel           = 50393905
         }
     }
