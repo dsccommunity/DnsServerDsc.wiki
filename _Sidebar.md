@@ -11,6 +11,7 @@
 - [DnsRecordPtr](DnsRecordPtr)
 - [DnsRecordSrv](DnsRecordSrv)
 - [DnsRecordSrvScoped](DnsRecordSrvScoped)
+- [DnsServerEDns](DnsServerEDns)
 - [DnsServerScavenging](DnsServerScavenging)
 - [Home](Home)
 - [xDnsRecord](xDnsRecord)

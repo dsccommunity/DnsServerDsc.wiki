@@ -32,11 +32,11 @@ Configuration EnableAndChangeScavengingIntervals_Config
     {
         DnsServerScavenging 'EnableScavengingAndChangeIntervals'
         {
-            DnsServer = 'localhost'
-            ScavengingState = $true
+            DnsServer          = 'localhost'
+            ScavengingState    = $true
             ScavengingInterval = '7.00:00:00'
-            RefreshInterval = '7.00:00:00'
-            NoRefreshInterval = '7.00:00:00'
+            RefreshInterval    = '7.00:00:00'
+            NoRefreshInterval  = '7.00:00:00'
         }
     }
 }
@@ -56,7 +56,7 @@ Configuration EnableScavenging_Config
     {
         DnsServerScavenging 'EnableScavenging'
         {
-            DnsServer = 'localhost'
+            DnsServer       = 'localhost'
             ScavengingState = $true
         }
     }
@@ -77,10 +77,10 @@ Configuration ChangeScavengingIntervals_Config
     {
         DnsServerScavenging 'ChangeScavengingIntervals'
         {
-            DnsServer = 'localhost'
+            DnsServer          = 'localhost'
             ScavengingInterval = '7.00:00:00'
-            RefreshInterval = '7.00:00:00'
-            NoRefreshInterval = '7.00:00:00'
+            RefreshInterval    = '7.00:00:00'
+            NoRefreshInterval  = '7.00:00:00'
         }
     }
 }
@@ -99,7 +99,7 @@ Configuration DisableScavenging_Config
     {
         DnsServerScavenging 'DisableScavenging'
         {
-            DnsServer = 'localhost'
+            DnsServer       = 'localhost'
             ScavengingState = $false
         }
     }
