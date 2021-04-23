@@ -26,7 +26,7 @@ of 10, weight of 20.
 ```powershell
 Configuration DnsRecordSrv_config
 {
-    Import-DscResource -ModuleName 'xDnsServer'
+    Import-DscResource -ModuleName 'DnsServerDsc'
 
     Node localhost
     {
@@ -54,7 +54,7 @@ weight of 50 and TTL of 5 hours.
 ```powershell
 Configuration DnsRecordSrv_full_config
 {
-    Import-DscResource -ModuleName 'xDnsServer'
+    Import-DscResource -ModuleName 'DnsServerDsc'
 
     Node localhost
     {
@@ -83,7 +83,7 @@ used to determine which record to remove.
 ```powershell
 Configuration DnsRecordSrv_Remove_config
 {
-    Import-DscResource -ModuleName 'xDnsServer'
+    Import-DscResource -ModuleName 'DnsServerDsc'
 
     Node localhost
     {

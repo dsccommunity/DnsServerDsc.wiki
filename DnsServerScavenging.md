@@ -24,9 +24,9 @@ This configuration will enable scavenging and change the scavenging intervals
 on the DNS server.
 
 ```powershell
-Configuration EnableAndChangeScavengingIntervals_Config
+Configuration DnsServerScavenging_EnableAndChangeScavengingIntervals_Config
 {
-    Import-DscResource -ModuleName 'xDnsServer'
+    Import-DscResource -ModuleName 'DnsServerDsc'
 
     Node localhost
     {
@@ -48,9 +48,9 @@ This configuration will enable scavenging on the DNS server, using
 the default interval values.
 
 ```powershell
-Configuration EnableScavenging_Config
+Configuration DnsServerScavenging_EnableScavenging_Config
 {
-    Import-DscResource -ModuleName 'xDnsServer'
+    Import-DscResource -ModuleName 'DnsServerDsc'
 
     Node localhost
     {
@@ -69,9 +69,9 @@ This configuration will change scavenging intervals on the DNS server, but
 does not enforce that scavenging is enabled.
 
 ```powershell
-Configuration ChangeScavengingIntervals_Config
+Configuration DnsServerScavenging_ChangeScavengingIntervals_Config
 {
-    Import-DscResource -ModuleName 'xDnsServer'
+    Import-DscResource -ModuleName 'DnsServerDsc'
 
     Node localhost
     {
@@ -91,9 +91,9 @@ Configuration ChangeScavengingIntervals_Config
 This configuration will disable scavenging on the DNS server.
 
 ```powershell
-Configuration DisableScavenging_Config
+Configuration DnsServerScavenging_DisableScavenging_Config
 {
-    Import-DscResource -ModuleName 'xDnsServer'
+    Import-DscResource -ModuleName 'DnsServerDsc'
 
     Node localhost
     {

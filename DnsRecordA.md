@@ -20,7 +20,7 @@ This configuration will ensure a DNS A record exists when only the mandatory pro
 ```powershell
 Configuration DnsRecordA_Mandatory_config
 {
-    Import-DscResource -ModuleName 'xDnsServer'
+    Import-DscResource -ModuleName 'DnsServerDsc'
 
     Node localhost
     {
@@ -42,7 +42,7 @@ This configuration will ensure a DNS A record exists when all properties are spe
 ```powershell
 Configuration DnsRecordA_Full_config
 {
-    Import-DscResource -ModuleName 'xDnsServer'
+    Import-DscResource -ModuleName 'DnsServerDsc'
 
     Node localhost
     {
@@ -68,7 +68,7 @@ Note that not all mandatory properties are necessarily key properties. Non-key p
 ```powershell
 Configuration DnsRecordA_Remove_config
 {
-    Import-DscResource -ModuleName 'xDnsServer'
+    Import-DscResource -ModuleName 'DnsServerDsc'
 
     Node localhost
     {

@@ -19,7 +19,7 @@ This configuration will ensure a DNS MX record exists when only the mandatory pr
 ```powershell
 Configuration DnsRecordMxScoped_Mandatory_config
 {
-    Import-DscResource -ModuleName 'xDnsServer'
+    Import-DscResource -ModuleName 'DnsServerDsc'
 
     Node localhost
     {
@@ -43,7 +43,7 @@ This configuration will ensure a DNS MX record exists when all properties are sp
 ```powershell
 Configuration DnsRecordMxScoped_Full_config
 {
-    Import-DscResource -ModuleName 'xDnsServer'
+    Import-DscResource -ModuleName 'DnsServerDsc'
 
     Node localhost
     {
@@ -71,7 +71,7 @@ Note that the 'Priority' property value will be ignored when determining whether
 ```powershell
 Configuration DnsRecordMxScoped_Remove_config
 {
-    Import-DscResource -ModuleName 'xDnsServer'
+    Import-DscResource -ModuleName 'DnsServerDsc'
 
     Node localhost
     {

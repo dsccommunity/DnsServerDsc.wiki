@@ -21,7 +21,7 @@ This configuration will ensure a DNS PTR record exists when only the mandatory p
 ```powershell
 Configuration DnsRecordPtr_Mandatory_config
 {
-    Import-DscResource -ModuleName 'xDnsServer'
+    Import-DscResource -ModuleName 'DnsServerDsc'
 
     Node localhost
     {
@@ -43,7 +43,7 @@ This configuration will ensure a DNS PTR record exists when all properties are s
 ```powershell
 Configuration DnsRecordPtr_Full_config
 {
-    Import-DscResource -ModuleName 'xDnsServer'
+    Import-DscResource -ModuleName 'DnsServerDsc'
 
     Node localhost
     {
@@ -67,7 +67,7 @@ This configuration will ensure a DNS PTR record does not exist when mandatory pr
 ```powershell
 Configuration DnsRecordPtr_Remove_config
 {
-    Import-DscResource -ModuleName 'xDnsServer'
+    Import-DscResource -ModuleName 'DnsServerDsc'
 
     Node localhost
     {
@@ -89,7 +89,7 @@ This configuration will ensure a DNS PTR record exists for an IPv6 address when 
 ```powershell
 Configuration DnsRecordPtr_Mandatory_v6_config
 {
-    Import-DscResource -ModuleName 'xDnsServer'
+    Import-DscResource -ModuleName 'DnsServerDsc'
 
     Node localhost
     {
@@ -111,7 +111,7 @@ This configuration will ensure a DNS PTR record exists for an IPv6 address when 
 ```powershell
 Configuration DnsRecordPtr_Full_v6_config
 {
-    Import-DscResource -ModuleName 'xDnsServer'
+    Import-DscResource -ModuleName 'DnsServerDsc'
 
     Node localhost
     {
@@ -135,7 +135,7 @@ This configuration will ensure a DNS PTR record does not exist for an IPv6 addre
 ```powershell
 Configuration DnsRecordPtr_Remove_v6_config
 {
-    Import-DscResource -ModuleName 'xDnsServer'
+    Import-DscResource -ModuleName 'DnsServerDsc'
 
     Node localhost
     {

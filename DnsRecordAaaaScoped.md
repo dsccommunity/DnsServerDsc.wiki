@@ -19,7 +19,7 @@ This configuration will ensure a DNS AAAA record exists when only the mandatory 
 ```powershell
 Configuration DnsRecordAaaaScoped_Mandatory_config
 {
-    Import-DscResource -ModuleName 'xDnsServer'
+    Import-DscResource -ModuleName 'DnsServerDsc'
 
     Node localhost
     {
@@ -42,7 +42,7 @@ This configuration will ensure a DNS AAAA record exists when all properties are 
 ```powershell
 Configuration DnsRecordAaaaScoped_Full_config
 {
-    Import-DscResource -ModuleName 'xDnsServer'
+    Import-DscResource -ModuleName 'DnsServerDsc'
 
     Node localhost
     {
@@ -69,7 +69,7 @@ Note that not all mandatory properties are necessarily key properties. Non-key p
 ```powershell
 Configuration DnsRecordAaaaScoped_Remove_config
 {
-    Import-DscResource -ModuleName 'xDnsServer'
+    Import-DscResource -ModuleName 'DnsServerDsc'
 
     Node localhost
     {

@@ -21,7 +21,7 @@ chat.contoso.com with a priority of 10, weight of 20.
 ```powershell
 Configuration DnsRecordSrvScoped_config
 {
-    Import-DscResource -ModuleName 'xDnsServer'
+    Import-DscResource -ModuleName 'DnsServerDsc'
 
     Node localhost
     {
@@ -50,7 +50,7 @@ a priority of 20, weight of 50 and Time To Live of 5 hours.
 ```powershell
 Configuration DnsRecordSrvScoped_full_config
 {
-    Import-DscResource -ModuleName 'xDnsServer'
+    Import-DscResource -ModuleName 'DnsServerDsc'
 
     Node localhost
     {
@@ -81,7 +81,7 @@ record to remove.
 ```powershell
 Configuration DnsRecordSrvScoped_Remove_config
 {
-    Import-DscResource -ModuleName 'xDnsServer'
+    Import-DscResource -ModuleName 'DnsServerDsc'
 
     Node localhost
     {

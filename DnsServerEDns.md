@@ -22,9 +22,9 @@ This configuration will change the cache timeout for
 extension mechanisms for DNS (EDNS) on the DNS server.
 
 ```powershell
-Configuration SetCacheTimeout_Config
+Configuration DnsServerEDns_SetCacheTimeout_Config
 {
-    Import-DscResource -ModuleName 'xDnsServer'
+    Import-DscResource -ModuleName 'DnsServerDsc'
 
     Node localhost
     {
@@ -43,9 +43,9 @@ This configuration will enable probes for the extension mechanisms for DNS
 (EDNS) on the DNS server.
 
 ```powershell
-Configuration EnableProbes_Config
+Configuration DnsServerEDns_EnableProbes_Config
 {
-    Import-DscResource -ModuleName 'xDnsServer'
+    Import-DscResource -ModuleName 'DnsServerDsc'
 
     Node localhost
     {
@@ -64,9 +64,9 @@ This configuration will allow to accepts queries for the extension mechanisms
 for DNS (EDNS) on the DNS server.
 
 ```powershell
-Configuration EnableReception_Config
+Configuration DnsServerEDns_EnableReception_Config
 {
-    Import-DscResource -ModuleName 'xDnsServer'
+    Import-DscResource -ModuleName 'DnsServerDsc'
 
     Node localhost
     {
