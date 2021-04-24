@@ -1,5 +1,7 @@
 # xDnsRecord
 
+>**DEPRECATED!** The resource has been replaced by _DnsServerA_, _DnsServerPtr_, and _DnsServerCName_ in the DSC resource module _DnsServerDsc_.
+
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
