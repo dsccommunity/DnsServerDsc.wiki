@@ -18,6 +18,7 @@
 - [DnsServerClientSubnet](DnsServerClientSubnet)
 - [DnsServerConditionalForwarder](DnsServerConditionalForwarder)
 - [DnsServerDiagnostics](DnsServerDiagnostics)
+- [DnsServerDsSetting](DnsServerDsSetting)
 - [DnsServerEDns](DnsServerEDns)
 - [DnsServerForwarder](DnsServerForwarder)
 - [DnsServerPrimaryZone](DnsServerPrimaryZone)
