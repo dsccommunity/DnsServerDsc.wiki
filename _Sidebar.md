@@ -27,6 +27,7 @@
 - [DnsServerScavenging](DnsServerScavenging)
 - [DnsServerSecondaryZone](DnsServerSecondaryZone)
 - [DnsServerSetting](DnsServerSetting)
+- [DnsServerSettingLegacy](DnsServerSettingLegacy)
 - [DnsServerZoneAging](DnsServerZoneAging)
 - [DnsServerZoneScope](DnsServerZoneScope)
 - [DnsServerZoneTransfer](DnsServerZoneTransfer)
