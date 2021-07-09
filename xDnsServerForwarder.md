@@ -1,5 +1,7 @@
 # xDnsServerForwarder
 
+> :warning: **DEPRECATED!** The resource has been replaced by _DnsServerForwarder_ in the DSC resource module _DnsServerDsc_.
+
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
