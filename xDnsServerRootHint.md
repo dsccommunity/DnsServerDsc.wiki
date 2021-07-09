@@ -1,5 +1,7 @@
 # xDnsServerRootHint
 
+> :warning: **DEPRECATED!** The resource has been replaced by _DnsServerRootHint_ in the DSC resource module _DnsServerDsc_.
+
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
