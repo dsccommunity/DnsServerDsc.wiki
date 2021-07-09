@@ -1,6 +1,6 @@
 # Welcome to the DnsServerDsc wiki
 
-<sup>*DnsServerDsc v3.0.1-preview0001*</sup>
+<sup>*DnsServerDsc v3.0.1-preview0002*</sup>
 
 Here you will find all the information you need to make use of the DnsServerDsc
 DSC resources in the latest release. This includes details of the resources
@@ -17,7 +17,13 @@ The documentation, examples, unit test, and integration tests have been removed
 for these deprecated resources. These resources will be removed
 in a future release.
 
+### DnsServerDsc
+
 - No deprecated resource at this time
+
+### xDnsServer
+
+The entire module xDnsServer has been deprecated. Please move to DnsServerDsc.
 
 ## Getting started
 

@@ -4,6 +4,8 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
+| **DomainName** | Key | System.String | Specifies the fully qualified DNS domain name for which the NameServer is authoritative. It must be a subdomain the zone or the zone itself. To specify all subdomains, use the '*' character (i.e.: *.contoso.com). (Key Parameter) | |
+| **NameServer** | Key | System.String | Specifies the name server of a domain. This should be a fully qualified domain name, not an IP address (Key Parameter) | |
 | **ZoneScope** | Key | System.String | Specifies the name of a zone scope. (Key Parameter) | |
 
 ## Description

@@ -4,6 +4,8 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
+| **Name** | Key | System.String | Specifies the name of a DNS server resource record object. (Key Parameter) | |
+| **HostNameAlias** | Key | System.String | Specifies a a canonical name target for a CNAME record. This must be a fully qualified domain name (FQDN). (Key Parameter) | |
 | **ZoneScope** | Key | System.String | Specifies the name of a zone scope. (Key Parameter) | |
 
 ## Description

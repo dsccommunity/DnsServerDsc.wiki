@@ -4,6 +4,8 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
+| **Name** | Key | System.String | Specifies the name of a DNS server resource record object. (Key Parameter) | |
+| **IPv4Address** | Key | System.String | Specifies the IPv4 address of a host. (Key Parameter) | |
 | **ZoneScope** | Key | System.String | Specifies the name of a zone scope. (Key Parameter) | |
 
 ## Description

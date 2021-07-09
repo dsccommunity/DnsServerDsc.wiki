@@ -4,6 +4,12 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
+| **SymbolicName** | Key | System.String | Service name for the SRV record. eg: xmpp, ldap, etc. (Key Parameter) | |
+| **Protocol** | Key | System.String | Service transmission protocol ('TCP' or 'UDP') (Key Parameter) | `TCP`, `UDP` |
+| **Port** | Key | System.UInt16 | The TCP or UDP port on which the service is found (Key Parameter) | |
+| **Target** | Key | System.String | Specifies the Target Hostname or IP Address. (Key Parameter) | |
+| **Priority** | Required | System.UInt16 | Specifies the Priority value of the SRV record. (Mandatory Parameter) | |
+| **Weight** | Required | System.UInt16 | Specifies the weight of the SRV record. (Mandatory Parameter) | |
 | **ZoneScope** | Key | System.String | Specifies the name of a zone scope. (Key Parameter) | |
 
 ## Description

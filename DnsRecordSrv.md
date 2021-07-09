@@ -4,6 +4,9 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
+| **ZoneName** | Key | System.String | Specifies the name of a DNS zone. (Key Parameter) | |
+| **TimeToLive** | Write | System.String | Specifies the TimeToLive value of the SRV record. Value must be in valid TimeSpan string format (i.e.: Days.Hours:Minutes:Seconds.Miliseconds or 30.23:59:59.999). | |
+| **Ensure** | Write | Ensure | Whether the host record should be present or removed. | |
 | **SymbolicName** | Key | System.String | Service name for the SRV record. eg: xmpp, ldap, etc. (Key Parameter) | |
 | **Protocol** | Key | System.String | Service transmission protocol ('TCP' or 'UDP') (Key Parameter) | `TCP`, `UDP` |
 | **Port** | Key | System.UInt16 | The TCP or UDP port on which the service is found (Key Parameter) | |
