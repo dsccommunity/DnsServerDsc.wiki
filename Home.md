@@ -1,6 +1,6 @@
 # Welcome to the DnsServerDsc wiki
 
-<sup>*DnsServerDsc v3.0.1-preview0003*</sup>
+<sup>*DnsServerDsc v3.0.1-preview0004*</sup>
 
 Here you will find all the information you need to make use of the DnsServerDsc
 DSC resources in the latest release. This includes details of the resources
