@@ -13,3 +13,73 @@
 ## Description
 
 The DnsRecordCname DSC resource manages CNAME DNS records against a specific zone on a Domain Name System (DNS) server.
+
+## Examples
+
+### Example 1
+
+This configuration will ensure a DNS CNAME record exists when only the mandatory properties are specified.
+
+```powershell
+Configuration DnsRecordCname_Mandatory_config
+{
+    Import-DscResource -ModuleName 'DnsServerDsc'
+
+    Node localhost
+    {
+        DnsRecordCname 'TestRecord'
+        {
+            ZoneName      = 'contoso.com'
+            Name          = 'bar'
+            HostNameAlias = 'quarks.contoso.com'
+            Ensure        = 'Present'
+        }
+    }
+}
+```
+
+### Example 2
+
+This configuration will ensure a DNS CNAME record exists when all properties are specified.
+
+```powershell
+Configuration DnsRecordCname_Full_config
+{
+    Import-DscResource -ModuleName 'DnsServerDsc'
+
+    Node localhost
+    {
+        DnsRecordCname 'TestRecord'
+        {
+            ZoneName      = 'contoso.com'
+            Name          = 'bar'
+            HostNameAlias = 'quarks.contoso.com'
+            TimeToLive    = '01:00:00'
+            DnsServer     = 'localhost'
+            Ensure        = 'Present'
+        }
+    }
+}
+```
+
+### Example 3
+
+This configuration will ensure a DNS CNAME record does not exist when mandatory properties are specified.
+
+```powershell
+Configuration DnsRecordCname_Remove_config
+{
+    Import-DscResource -ModuleName 'DnsServerDsc'
+
+    Node localhost
+    {
+        DnsRecordCname 'TestRecord'
+        {
+            ZoneName      = 'contoso.com'
+            Name          = 'bar'
+            HostNameAlias = 'quarks.contoso.com'
+            Ensure        = 'Absent'
+        }
+    }
+}
+```

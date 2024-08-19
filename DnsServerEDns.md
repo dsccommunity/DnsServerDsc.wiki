@@ -8,6 +8,7 @@
 | **CacheTimeout** | Write | System.String | Specifies the number of seconds that the DNS server caches EDNS information. | |
 | **EnableProbes** | Write | Nullable[System.Boolean] | Specifies whether to enable the server to probe other servers to determine whether they support EDNS. | |
 | **EnableReception** | Write | Nullable[System.Boolean] | Specifies whether the DNS server accepts queries that contain an EDNS record. | |
+| **Reasons** | Read | DnsServerReason[] | Returns the reason a property is not in desired state. | |
 
 ## Description
 

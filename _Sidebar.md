@@ -1,5 +1,7 @@
-# DnsServerDsc Module
- 
+﻿[Home](Home)
+
+### General
+
 - [DnsRecordA](DnsRecordA)
 - [DnsRecordAaaa](DnsRecordAaaa)
 - [DnsRecordAaaaScoped](DnsRecordAaaaScoped)
@@ -31,19 +33,3 @@
 - [DnsServerZoneAging](DnsServerZoneAging)
 - [DnsServerZoneScope](DnsServerZoneScope)
 - [DnsServerZoneTransfer](DnsServerZoneTransfer)
-- [Home](Home)
-- [xDnsRecord](xDnsRecord)
-- [xDnsRecordMx](xDnsRecordMx)
-- [xDnsRecordSrv](xDnsRecordSrv)
-- [xDnsServerADZone](xDnsServerADZone)
-- [xDnsServerClientSubnet](xDnsServerClientSubnet)
-- [xDnsServerConditionalForwarder](xDnsServerConditionalForwarder)
-- [xDnsServerDiagnostics](xDnsServerDiagnostics)
-- [xDnsServerForwarder](xDnsServerForwarder)
-- [xDnsServerPrimaryZone](xDnsServerPrimaryZone)
-- [xDnsServerRootHint](xDnsServerRootHint)
-- [xDnsServerSecondaryZone](xDnsServerSecondaryZone)
-- [xDnsServerSetting](xDnsServerSetting)
-- [xDnsServerZoneAging](xDnsServerZoneAging)
-- [xDnsServerZoneScope](xDnsServerZoneScope)
-- [xDnsServerZoneTransfer](xDnsServerZoneTransfer)
