@@ -1,6 +1,6 @@
 ﻿[Home](Home)
 
-### General
+### Resources
 
 - [DnsRecordA](DnsRecordA)
 - [DnsRecordAaaa](DnsRecordAaaa)

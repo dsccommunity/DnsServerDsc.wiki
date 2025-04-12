@@ -1,13 +1,11 @@
-# DnsServerZoneAging
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **Name** | Key | String | Name of the DNS forward or reverse lookup zone. | |
 | **Enabled** | Required | Boolean | Option to enable scavenge stale resource records on the zone. | |
-| **RefreshInterval** | Write | UInt32 | Refresh interval for record scavenging in hours. Default value is `168`, 7 days. | |
 | **NoRefreshInterval** | Write | UInt32 | No-refresh interval for record scavenging in hours. Default value is `168`, 7 days. | |
+| **RefreshInterval** | Write | UInt32 | Refresh interval for record scavenging in hours. Default value is `168`, 7 days. | |
 
 ## Description
 
@@ -60,4 +58,6 @@ Configuration DnsServerZoneAging_reverse_config
     }
 }
 ```
+
+
 

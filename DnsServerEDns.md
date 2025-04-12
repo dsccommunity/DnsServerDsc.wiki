@@ -1,13 +1,11 @@
-# DnsServerEDns
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **DnsServer** | Key | System.String | The host name of the Domain Name System (DNS) server, or use `'localhost'` for the current node. | |
 | **CacheTimeout** | Write | System.String | Specifies the number of seconds that the DNS server caches EDNS information. | |
-| **EnableProbes** | Write | Nullable[System.Boolean] | Specifies whether to enable the server to probe other servers to determine whether they support EDNS. | |
-| **EnableReception** | Write | Nullable[System.Boolean] | Specifies whether the DNS server accepts queries that contain an EDNS record. | |
+| **EnableProbes** | Write | System.Boolean | Specifies whether to enable the server to probe other servers to determine whether they support EDNS. | |
+| **EnableReception** | Write | System.Boolean | Specifies whether the DNS server accepts queries that contain an EDNS record. | |
 | **Reasons** | Read | DnsServerReason[] | Returns the reason a property is not in desired state. | |
 
 ## Description
@@ -79,3 +77,5 @@ Configuration DnsServerEDns_EnableReception_Config
     }
 }
 ```
+
+

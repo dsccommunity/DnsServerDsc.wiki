@@ -1,5 +1,3 @@
-# DnsServerZoneTransfer
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
@@ -30,4 +28,6 @@ Configuration DnsServerZoneTransfer_config
     }
 }
 ```
+
+
 

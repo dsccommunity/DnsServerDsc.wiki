@@ -1,13 +1,11 @@
-# DnsServerClientSubnet
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **Name** | Key | String | Specifies the name of the client subnet. | |
+| **Ensure** | Write | String | Should this DNS server client subnet be present or absent | `Present`, `Absent` |
 | **IPv4Subnet** | Write | StringArray[] | Specify an array (1 or more values) of IPv4 Subnet addresses in CIDR Notation. | |
 | **IPv6Subnet** | Write | StringArray[] | Specify an array (1 or more values) of IPv6 Subnet addresses in CIDR Notation. | |
-| **Ensure** | Write | String | Should this DNS server client subnet be present or absent | `Present`, `Absent` |
 
 ## Description
 
@@ -39,4 +37,6 @@ Configuration DnsServerClientSubnet_config
     }
 }
 ```
+
+
 

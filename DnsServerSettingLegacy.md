@@ -1,13 +1,11 @@
-# DnsServerSettingLegacy
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **DnsServer** | Key | String | Specifies the DNS server to connect to, or use 'localhost' for the current node. | |
 | **DisjointNets** | Write | Boolean | Indicates whether the default port binding for a socket used to send queries to remote DNS Servers can be overridden. | |
-| **NoForwarderRecursion** | Write | Boolean | TRUE if the DNS server does not use recursion when name-resolution through forwarders fails. | |
 | **LogLevel** | Write | UInt32 | Indicates which policies are activated in the Event Viewer system log. | |
+| **NoForwarderRecursion** | Write | Boolean | TRUE if the DNS server does not use recursion when name-resolution through forwarders fails. | |
 
 ## Description
 
@@ -69,4 +67,6 @@ Configuration DnsServerSettingLegacy_RemoteNode_Config
     }
 }
 ```
+
+
 

@@ -1,15 +1,13 @@
-# DnsServerADZone
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **Name** | Key | String | Name of the AD DNS zone | |
-| **DynamicUpdate** | Write | String | AD zone dynamic DNS update option. Defaults to `'Secure'`. | `None`, `NonSecureAndSecure`, `Secure` |
 | **ReplicationScope** | Required | String | AD zone replication scope option. | `Custom`, `Domain`, `Forest`, `Legacy` |
-| **DirectoryPartitionName** | Write | String | Name of the directory partition on which to store the zone. Use this parameter when the ReplicationScope parameter has a value of Custom. | |
 | **ComputerName** | Write | String | Specifies a DNS server. If you do not specify this parameter, the command runs on the local system. | |
 | **Credential** | Write | PSCredential | Specifies the credential to use to create the AD zone on a remote computer. This parameter can only be used when you also are passing a value for the `ComputerName` parameter. | |
+| **DirectoryPartitionName** | Write | String | Name of the directory partition on which to store the zone. Use this parameter when the ReplicationScope parameter has a value of Custom. | |
+| **DynamicUpdate** | Write | String | AD zone dynamic DNS update option. Defaults to `'Secure'`. | `None`, `NonSecureAndSecure`, `Secure` |
 | **Ensure** | Write | String | Whether the DNS zone should be available or removed | `Present`, `Absent` |
 
 ## Description
@@ -70,4 +68,6 @@ Configuration DnsServerADZone_reverse_config
     }
 }
 ```
+
+
 

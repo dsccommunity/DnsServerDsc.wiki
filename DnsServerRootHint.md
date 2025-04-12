@@ -1,5 +1,3 @@
-# DnsServerRootHint
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
@@ -66,4 +64,6 @@ Configuration DnsServerRootHint_remove_config
     }
 }
 ```
+
+
 

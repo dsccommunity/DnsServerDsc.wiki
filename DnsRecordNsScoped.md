@@ -1,12 +1,14 @@
-# DnsRecordNsScoped
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **DomainName** | Key | System.String | Specifies the fully qualified DNS domain name for which the NameServer is authoritative. It must be a subdomain the zone or the zone itself. To specify all subdomains, use the '*' character (i.e.: *.contoso.com). (Key Parameter) | |
 | **NameServer** | Key | System.String | Specifies the name server of a domain. This should be a fully qualified domain name, not an IP address (Key Parameter) | |
+| **ZoneName** | Key | System.String | Specifies the name of a DNS zone. (Key Parameter) | |
 | **ZoneScope** | Key | System.String | Specifies the name of a zone scope. (Key Parameter) | |
+| **DnsServer** | Write | System.String | The host name of the Domain Name System (DNS) server, or use 'localhost' for the current node. Defaults to `'localhost'`. | |
+| **Ensure** | Write | Ensure | Whether the host record should be present or removed. | `Present`, `Absent` |
+| **TimeToLive** | Write | System.String | Specifies the TimeToLive value of the SRV record. Value must be in valid TimeSpan string format (i.e.: Days.Hours:Minutes:Seconds.Miliseconds or 30.23:59:59.999). | |
 
 ## Description
 
@@ -86,3 +88,5 @@ Configuration DnsRecordNsScoped_Remove_config
     }
 }
 ```
+
+

@@ -1,14 +1,12 @@
-# DnsServerForwarder
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **IsSingleInstance** | Key | String | Specifies the resource is a single instance, the value must be `'Yes'`. | `Yes` |
-| **IPAddresses** | Write | StringArray[] | IP addresses of the forwarders | |
-| **UseRootHint** | Write | Boolean | Specifies if you want to use root hint or not. | |
 | **EnableReordering** | Write | Boolean | Specifies whether to enable the DNS server to reorder forwarders dynamically. | |
+| **IPAddresses** | Write | StringArray[] | IP addresses of the forwarders | |
 | **Timeout** | Write | UInt32 | Specifies the number of seconds that the DNS server waits for a response from the forwarder. The minimum value is 0, and the maximum value is 15. | |
+| **UseRootHint** | Write | Boolean | Specifies if you want to use root hint or not. | |
 
 ## Description
 
@@ -147,4 +145,6 @@ Configuration DnsServerForwarder_SetTimeout_Config
     }
 }
 ```
+
+
 

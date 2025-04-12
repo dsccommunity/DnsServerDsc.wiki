@@ -1,13 +1,11 @@
-# DnsServerPrimaryZone
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **Name** | Key | String | Name of the DNS Server primary zone | |
-| **ZoneFile** | Write | String | Name of the DNS Server primary zone file. If not specified, defaults to 'ZoneName.dns'. | |
 | **DynamicUpdate** | Write | String | Primary zone dynamic DNS update option. Defaults to `'None'`. | `None`, `NonSecureAndSecure` |
 | **Ensure** | Write | String | Whether the DNS zone should be present or absent | `Present`, `Absent` |
+| **ZoneFile** | Write | String | Name of the DNS Server primary zone file. If not specified, defaults to 'ZoneName.dns'. | |
 
 ## Description
 
@@ -137,4 +135,6 @@ Configuration DnsServerPrimaryZone_RemoveReversePrimaryZone_Config
     }
 }
 ```
+
+
 

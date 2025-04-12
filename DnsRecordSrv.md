@@ -1,18 +1,17 @@
-# DnsRecordSrv
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **ZoneName** | Key | System.String | Specifies the name of a DNS zone. (Key Parameter) | |
-| **TimeToLive** | Write | System.String | Specifies the TimeToLive value of the SRV record. Value must be in valid TimeSpan string format (i.e.: Days.Hours:Minutes:Seconds.Miliseconds or 30.23:59:59.999). | |
-| **Ensure** | Write | Ensure | Whether the host record should be present or removed. | |
-| **SymbolicName** | Key | System.String | Service name for the SRV record. eg: xmpp, ldap, etc. (Key Parameter) | |
-| **Protocol** | Key | System.String | Service transmission protocol ('TCP' or 'UDP') (Key Parameter) | `TCP`, `UDP` |
 | **Port** | Key | System.UInt16 | The TCP or UDP port on which the service is found (Key Parameter) | |
+| **Protocol** | Key | System.String | Service transmission protocol ('TCP' or 'UDP') (Key Parameter) | `TCP`, `UDP` |
+| **SymbolicName** | Key | System.String | Service name for the SRV record. eg: xmpp, ldap, etc. (Key Parameter) | |
 | **Target** | Key | System.String | Specifies the Target Hostname or IP Address. (Key Parameter) | |
+| **ZoneName** | Key | System.String | Specifies the name of a DNS zone. (Key Parameter) | |
 | **Priority** | Required | System.UInt16 | Specifies the Priority value of the SRV record. (Mandatory Parameter) | |
 | **Weight** | Required | System.UInt16 | Specifies the weight of the SRV record. (Mandatory Parameter) | |
+| **DnsServer** | Write | System.String | The host name of the Domain Name System (DNS) server, or use 'localhost' for the current node. Defaults to `'localhost'`. | |
+| **Ensure** | Write | Ensure | Whether the host record should be present or removed. | `Present`, `Absent` |
+| **TimeToLive** | Write | System.String | Specifies the TimeToLive value of the SRV record. Value must be in valid TimeSpan string format (i.e.: Days.Hours:Minutes:Seconds.Miliseconds or 30.23:59:59.999). | |
 
 ## Description
 
@@ -104,3 +103,5 @@ Configuration DnsRecordSrv_Remove_config
     }
 }
 ```
+
+

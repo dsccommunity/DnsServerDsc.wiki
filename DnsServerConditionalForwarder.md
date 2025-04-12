@@ -1,14 +1,12 @@
-# DnsServerConditionalForwarder
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **Ensure** | Write | String | Ensure whether the zone is absent or present. | `Present`, `Absent` |
 | **Name** | Key | String | The name of the zone to manage. | |
+| **DirectoryPartitionName** | Write | String | The name of the directory partition to use when the ReplicationScope is `Custom`. This value is ignored for all other replication scopes. | |
+| **Ensure** | Write | String | Ensure whether the zone is absent or present. | `Present`, `Absent` |
 | **MasterServers** | Write | StringArray[] | The IP addresses the forwarder should use. Mandatory if Ensure is present. | |
 | **ReplicationScope** | Write | String | Whether the conditional forwarder should be replicated in AD, and the scope of that replication. Default is `None`. | `None`, `Custom`, `Domain`, `Forest`, `Legacy` |
-| **DirectoryPartitionName** | Write | String | The name of the directory partition to use when the ReplicationScope is `Custom`. This value is ignored for all other replication scopes. | |
 | **ZoneType** | Read | String | The zone type | |
 
 ## Description
@@ -40,4 +38,6 @@ Configuration DnsServerConditionalForwarder_config
     }
 }
 ```
+
+
 

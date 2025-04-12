@@ -1,5 +1,3 @@
-# DnsServerDiagnostics
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
@@ -142,4 +140,6 @@ Configuration DnsServerDiagnostics_RemoteNode_Config
     }
 }
 ```
+
+
 
