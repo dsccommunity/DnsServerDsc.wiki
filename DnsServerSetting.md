@@ -8,10 +8,10 @@
 | **AllowCnameAtNs** | Write | Boolean | Specifies whether the server will permit the target domain names of NS records to resolve to CNAME records. If `$true`, this pattern of DNS records will be allowed; otherwise, the DNS server will return errors when encountering this pattern of DNS records while resolving queries. | |
 | **AllowReadOnlyZoneTransfer** | Write | Boolean | Specifies whether the DNS server will allow zone transfers for zones that are stored in the directory server when the directory server does not support write operations. | |
 | **AllowUpdate** | Write | Boolean | Specifies whether the DNS Server accepts dynamic update requests. `$true` to allow any DNS update operation; otherwise, `$false`. | |
-| **AppendMsZoneTransferTag** | Write | Boolean | Specifies whether the DNS server will indicate to the remote DNS servers that it supports multiple DNS records in each zone transfer response message by appending the characters MS at the end of zone transfer requests. The value SHOULD be limited to `0x00000000` and `0x0000000`, but it MAY be any value. | |
+| **AppendMsZoneTransferTag** | Write | Boolean | Specifies whether the DNS server will indicate to the remote DNS servers that it supports multiple DNS records in each zone transfer response message by appending the characters MS at the end of zone transfer requests. The value SHOULD be limited to 0 and 1 (0x00000000 and 0x0000001), but it MAY be any value. | |
 | **AutoCacheUpdate** | Write | Boolean | Specifies whether the DNS Server attempts to update its cache entries using data from root servers. `$true` to cache delegation information; otherwise, `$false`. | |
 | **AutoConfigFileZones** | Write | UInt32 | Specifies the type of zones for which SOA and NS records will be automatically configured with the DNS server's local host name as the primary DNS server for the zone when the zone is loaded from file. | |
-| **AutoCreateDelegation** | Write | UInt32 | Specifies possible settings for automatic delegation creation for new zones on the DNS server. The value SHOULD be limited to the range from `0x00000000` to `0x00000002`, inclusive, but it MAY be any value. | |
+| **AutoCreateDelegation** | Write | UInt32 | Specifies possible settings for automatic delegation creation for new zones on the DNS server. The value SHOULD be limited to the range from 0 to 2 (0x00000000 to 0x00000002), inclusive, but it MAY be any value. | |
 | **BindSecondaries** | Write | Boolean | Specifies whether the server will permit send DNS zone transfer response messages with more than one record in each response if the zone transfer request did not have the characters MS appended to it. If set to `$true`, the DNS server will include only one record in each response if the zone transfer request did not have the characters MS appended to it. | |
 | **BootMethod** | Write | UInt32 | Specifies the boot method used by the DNS server. | |
 | **DeleteOutsideGlue** | Write | Boolean | Specifies whether the DNS server will delete DNS glue records found outside a delegated subzone when reading records from persistent storage. | |
@@ -30,16 +30,17 @@
 | **ForwardDelegations** | Write | Boolean | Specifies how the DNS server will handle forwarding and delegations. If set to `$true`, the DNS server MUST use forwarders instead of a cached delegation when both are available. Otherwise, the DNS server MUST use a cached delegation instead of forwarders when both are available. | |
 | **IgnoreAllPolicies** | Write | Boolean | Specifies whether to ignore all policies on the DNS server. `$true` to ignore all policies on the DNS server; otherwise, `$false`. | |
 | **IgnoreServerLevelPolicies** | Write | Boolean | Specifies whether to ignore the server level policies on the DNS server. `$true` to ignore the server level policies on the DNS server; otherwise, `$false`. | |
-| **LameDelegationTTL** | Write | String | Specifies the time span that must elapse before the DNS server will re-query DNS servers of the parent zone when a lame delegation is encountered. The value SHOULD be limited to the range from `0x00000000` to `0x00278D00` 30 days, inclusive, but it MAY be any value. | |
+| **LameDelegationTTL** | Write | String | Specifies the time span that must elapse before the DNS server will re-query DNS servers of the parent zone when a lame delegation is encountered. The value SHOULD be limited to the range from 0 to 2592000 (0x00000000 to 0x00278D00, 30 days), inclusive, but it MAY be any value. | |
 | **ListeningIPAddress** | Write | StringArray[] | Specifies the listening IP addresses of the DNS server. The list of IP addresses on which the DNS Server can receive queries. | |
 | **LocalNetPriority** | Write | Boolean | Specifies whether the DNS Server gives priority to the local net address when returning A records. `$true` to return A records in order of their similarity to the IP address of the querying client.; otherwise, `$false`. | |
 | **LocalNetPriorityMask** | Write | UInt32 | Specifies the value which specifies the network mask the DNS server will use to sort IPv4 addresses. A value of `0xFFFFFFFF` indicates that the DNS server MUST use traditional IPv4 network mask for the address. Any other value is a network mask, in host byte order that the DNS server MUST use to retrieve network masks from IP addresses for sorting purposes. | |
 | **LooseWildcarding** | Write | Boolean | Specifies he type of algorithm that the DNS server will use to locate a wildcard node when using a DNS wildcard record RFC1034 to answer a query. If true, the DNS server will use the first node it encounters with a record of the same type as the query type. Otherwise, the DNS server will use the first node it encounters that has records of any type. | |
-| **MaximumRodcRsoAttemptsPerCycle** | Write | UInt32 | Specifies the maximum number of queued single object replication operations that should be attempted during each five minute interval of DNS server operation. The value MUST be limited to the range from `0x00000001` to `0x000F4240`, inclusive. | |
-| **MaximumRodcRsoQueueLength** | Write | UInt32 | Specifies the maximum number of single object replication operations that may be queued at any given time by the DNS server. The value MUST be limited to the range from `0x00000000` to `0x000F4240`, inclusive. If the value is `0x00000000` the DNS server MUST NOT enforce an upper bound on the number of single object replication operations queued at any given time. | |
+| **MaximumRodcRsoAttemptsPerCycle** | Write | UInt32 | Specifies the maximum number of queued single object replication operations that should be attempted during each five minute interval of DNS server operation. The value MUST be limited to the range from 1 to 1000000 (0x00000001 to 0x000F4240), inclusive. | |
+| **MaximumRodcRsoQueueLength** | Write | UInt32 | Specifies the maximum number of single object replication operations that may be queued at any given time by the DNS server. The value MUST be limited to the range from 0 to 1000000 (0x00000000 to 0x000F4240), inclusive. If the value is 0x00000000 the DNS server MUST NOT enforce an upper bound on the number of single object replication operations queued at any given time. | |
 | **MaximumSignatureScanPeriod** | Write | String | Specifies the maximum period between zone scans to update DnsSec signatures for resource records. | |
 | **MaximumTrustAnchorActiveRefreshInterval** | Write | String | Specifies the maximum value for the active refresh interval for a trust anchor. Must not be higher than 15 days. | |
-| **MaxResourceRecordsInNonSecureUpdate** | Write | UInt32 | Specifies the maximum number of resource records that the DNS server will accept in a single DNS update request. The value SHOULD be limited to the range from `0x0000000A` to `0x00000078`, inclusive, but it MAY be any value. | |
+| **MaximumUdpPacketSize** | Write | UInt32 | Specifies the maximum UDP packet size, in bytes, that the DNS server can accept. The value MUST be limited to the range from 512 to 16384 (0x00000200 to 0x00004000), inclusive. If the value is updated, the DNS Server service will be restarted. This value can only be set if the DnsServer parameter is set to 'localhost'. | |
+| **MaxResourceRecordsInNonSecureUpdate** | Write | UInt32 | Specifies the maximum number of resource records that the DNS server will accept in a single DNS update request. The value SHOULD be limited to the range from 10 to 120 (0x0000000A to 0x00000078), inclusive, but it MAY be any value. | |
 | **NameCheckFlag** | Write | UInt32 | Specifies the level of domain name checking and validation on the DNS server, the set of eligible characters to be used in DNS names. | |
 | **NoUpdateDelegations** | Write | Boolean | Specifies whether the DNS server will accept DNS updates to delegation records of type NS. | |
 | **OpenAclOnProxyUpdates** | Write | Boolean | Specifies whether the DNS server allows sharing of DNS records with the DnsUpdateProxy group when processing updates in secure zones that are stored in the directory service. | |
@@ -47,8 +48,8 @@
 | **QuietRecvFaultInterval** | Write | UInt32 | Specifies the minimum time interval, in seconds, starting when the server begins waiting for the query to arrive on the network, after which the server MAY log a debug message indicating that the server is to stop running. If the value is zero or is less than the value of **QuietRecvLogInterval*, then the value of **QuietRecvLogInterval** MUST be used. If the value is greater than or equal to the value of **QuietRecvLogInterval**, then the literal value of **QuietRecvFaultInterval** MUST be used. Used to debug reception of UDP traffic for a recursive query. | |
 | **QuietRecvLogInterval** | Write | UInt32 | Specifies the minimum time interval, in seconds, starting when the server begins waiting for the query to arrive on the network, or when the server logs an eponymous debug message for the query, after which the server MUST log a debug message indicating that the server is still waiting to receive network traffic. If the value is zero, logging associated with the two **QuietRecv** properties MUST be disabled, and the **QuietRecvFaultInterval** property MUST be ignored. If the value is non-zero, logging associated with the two **QuietRecv** properties MUST be enabled, and the **QuietRecvFaultInterval** property MUST NOT be ignored. Used to debug reception of UDP traffic for a recursive query. | |
 | **ReloadException** | Write | Boolean | Specifies whether the DNS server will perform an internal restart if an unexpected fatal error is encountered. | |
-| **RemoteIPv4RankBoost** | Write | UInt32 | Specifies the value to add to all IPv4 addresses for remote DNS servers when selecting between IPv4 and IPv6 remote DNS server addresses. The value MUST be limited to the range from `0x00000000` to `0x0000000A`, inclusive. | |
-| **RemoteIPv6RankBoost** | Write | UInt32 | Specifies the value to add to all IPv6 addresses for remote DNS servers when selecting between IPv4 and IPv6 remote DNS server addresses. The value MUST be limited to the range from `0x00000000` to `0x0000000A`, inclusive. | |
+| **RemoteIPv4RankBoost** | Write | UInt32 | Specifies the value to add to all IPv4 addresses for remote DNS servers when selecting between IPv4 and IPv6 remote DNS server addresses. The value MUST be limited to the range from 0 to 10 (0x00000000 to 0x0000000A), inclusive. | |
+| **RemoteIPv6RankBoost** | Write | UInt32 | Specifies the value to add to all IPv6 addresses for remote DNS servers when selecting between IPv4 and IPv6 remote DNS server addresses. The value MUST be limited to the range from 0 to 10 (0x00000000 to 0x0000000A), inclusive. | |
 | **RootTrustAnchorsURL** | Write | String | Specifies the URL of the root trust anchor on the DNS server. | |
 | **RoundRobin** | Write | Boolean | Specifies whether the DNS Server round robins multiple A records. `$true` to enable Round-robin DNS on the DNS server; otherwise, `$false`. | |
 | **RpcProtocol** | Write | UInt32 | Specifies the DNS_RPC_PROTOCOLS section 2.2.1.1.2 value corresponding to the RPC protocols to which the DNS server will respond. If this value is set to `0x00000000`, the DNS server MUST NOT respond to RPC requests for any protocol. | |
@@ -60,13 +61,13 @@
 | **SocketPoolExcludedPortRanges** | Write | StringArray[] | Specifies the port ranges that should be excluded. | |
 | **SocketPoolSize** | Write | UInt32 | Specifies the number of UDP sockets per address family that the DNS server will use for sending remote queries. | |
 | **StrictFileParsing** | Write | Boolean | Specifies whether the DNS server will treat errors encountered while reading zones from a file as fatal. | |
-| **SyncDsZoneSerial** | Write | UInt32 | Specifies the conditions under which the DNS server should immediately commit uncommitted zone serial numbers to persistent storage. The value SHOULD be limited to the range from `0x00000000` to `0x00000004`, inclusive, but it MAY be any value. | |
-| **TcpReceivePacketSize** | Write | UInt32 | Specifies the maximum TCP packet size, in bytes, that the DNS server can accept. The value MUST be limited to the range from `0x00004000` to `0x00010000`, inclusive. | |
+| **SyncDsZoneSerial** | Write | UInt32 | Specifies the conditions under which the DNS server should immediately commit uncommitted zone serial numbers to persistent storage. The value SHOULD be limited to the range from 0 to 4 (0x00000000 to 0x00000004), inclusive, but it MAY be any value. | |
+| **TcpReceivePacketSize** | Write | UInt32 | Specifies the maximum TCP packet size, in bytes, that the DNS server can accept. The value MUST be limited to the range from 16384 to 65536 (0x00004000 to 0x00010000), inclusive. | |
 | **UpdateOptions** | Write | UInt32 | Specifies the DNS update options used by the DNS server. | |
 | **VirtualizationInstanceOptionValue** | Write | UInt32 | Specifies the virtualization instance option to be sent in ENDS0. | |
 | **WriteAuthorityNS** | Write | Boolean | Specifies whether the DNS server will include NS records for the root of a zone in DNS responses that are answered using authoritative zone data. | |
 | **XfrConnectTimeout** | Write | UInt32 | Specifies the time span, in seconds, in which a primary DNS server waits for a transfer response from its secondary server. The default value is `30`. After the time-out value expires, the connection is terminated. | |
-| **XfrThrottleMultiplier** | Write | UInt32 | Specifies the multiple used to determine how long the DNS server should refuse zone transfer requests after a successful zone transfer has been completed. The total time for which a zone will refuse another zone transfer request at the end of a successful zone transfer is computed as this value multiplied by the number of seconds required for the zone transfer that just completed. The server SHOULD refuse zone transfer requests for no more than ten minutes. The value SHOULD be limited to the range from `0x00000000` to `0x00000064`, inclusive, but it MAY be any value. | |
+| **XfrThrottleMultiplier** | Write | UInt32 | Specifies the multiple used to determine how long the DNS server should refuse zone transfer requests after a successful zone transfer has been completed. The total time for which a zone will refuse another zone transfer request at the end of a successful zone transfer is computed as this value multiplied by the number of seconds required for the zone transfer that just completed. The server SHOULD refuse zone transfer requests for no more than ten minutes. The value SHOULD be limited to the range from 0 to 100 (0x00000000 to 0x00000064), inclusive, but it MAY be any value. | |
 | **ZoneWritebackInterval** | Write | String | Specifies the zone write back interval for file backed zones. | |
 | **AllIPAddress** | Read | StringArray[] | Returns all of the IP addresses managed by the DNS server. | |
 | **BuildNumber** | Read | UInt32 | Returns the The build version of the OS of the DNS server. | |
@@ -75,7 +76,6 @@
 | **ForestDirectoryPartitionBaseName** | Read | String | Returns the application directory partition for the forest the DNS server belongs to. Applicable only for active directory integrated DNS server. | |
 | **IsReadOnlyDC** | Read | Boolean | Returns `$true` if write operations are enabled on the directory server; otherwise, `$false`. | |
 | **MajorVersion** | Read | UInt32 | Returns the major version of the OS of the DNS server. | |
-| **MaximumUdpPacketSize** | Read | UInt32 | Returns the maximum UDP packet size, in bytes, that the DNS server can accept. | |
 | **MinorVersion** | Read | UInt32 | Returns the minor version of the OS of the DNS server. | |
 
 ## Description
@@ -90,6 +90,10 @@ that the credential the resource is run as have the correct permissions
 at the target node and the necessary network traffic is permitted (_WsMan_
 protocol). It is possible to run the resource with specific credentials using the
 built-in parameter **PsDscRunAsCredential**.
+
+The parameter **MaximumUdpPacketSize** can only be set when **DnsServer**
+is set to `'localhost'`, and after it is changed the DNS Server service will be
+restarted to make the setting effective - this may cause a short about of downtime.
 
 Please see [DnsServerSetting class](https://docs.microsoft.com/en-us/previous-versions/windows/desktop/dnsserverpsprov/dnsserversetting)
 for more information around the properties this resource supports.
@@ -185,6 +189,7 @@ Configuration DnsServerSetting_CurrentNode_Config
             MaximumSignatureScanPeriod              = '2.00:00:00'
             MaximumTrustAnchorActiveRefreshInterval = '15.00:00:00'
             ZoneWritebackInterval                   = '00:01:00'
+            MaximumUdpPacketSize                    = 1224
         }
     }
 }
@@ -270,6 +275,7 @@ Configuration DnsServerSetting_RemoteNode_Config
             MaximumSignatureScanPeriod              = '2.00:00:00'
             MaximumTrustAnchorActiveRefreshInterval = '15.00:00:00'
             ZoneWritebackInterval                   = '00:01:00'
+            MaximumUdpPacketSize                    = 1224
         }
     }
 }
