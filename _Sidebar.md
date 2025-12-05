@@ -15,6 +15,8 @@
 - [DnsRecordPtr](DnsRecordPtr)
 - [DnsRecordSrv](DnsRecordSrv)
 - [DnsRecordSrvScoped](DnsRecordSrvScoped)
+- [DnsRecordTxt](DnsRecordTxt)
+- [DnsRecordTxtScoped](DnsRecordTxtScoped)
 - [DnsServerADZone](DnsServerADZone)
 - [DnsServerCache](DnsServerCache)
 - [DnsServerClientSubnet](DnsServerClientSubnet)
